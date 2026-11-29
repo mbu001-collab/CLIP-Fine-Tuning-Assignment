@@ -1,0 +1,12 @@
+Metric,Original CLIP,Adapter
+Training loss,-,0.144
+Validation loss,-,0.2029
+Test loss,1.2023,0.2009
+Image-to-text R@1,52.42,57.17
+Image-to-text R@5,79.5,85.0
+Text-to-image R@1,50.0,56.67
+Text-to-image R@5,79.17,82.67
+Trainable parameters,0,1982976
+Trainable percentage,0%,1.29%
+Training time (seconds),-,75.49
+Checkpoint size (MB),-,7.6
